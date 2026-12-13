@@ -1,12 +1,13 @@
-﻿int temperature = 22;
+﻿Console.Write("Введите количество очков: ");
+int points = Convert.ToInt32(Console.ReadLine());
 
-string result = temperature switch
+string result = points switch
 {
-    < 0 => "Мороз",
-    <= 14 => "Прохладно",
-    <= 24 => "Комфортно",
-    <= 34 => "Жарко",
-    _ => "Очень жарко"
+    < 0 => "Ошибка",
+    < 1000 => "Новичок",
+    < 5000 => "Опытный",
+    < 10000 => "Продвинутый",
+    _ => "Мастер"
 };
 
 Console.WriteLine(result);
